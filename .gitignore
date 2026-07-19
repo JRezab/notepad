@@ -12,3 +12,5 @@ captures/
 *.aab
 *.log
 output-metadata.json
+key.properties
+*.jks
